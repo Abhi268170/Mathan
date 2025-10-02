@@ -1,0 +1,78 @@
+.ck.ck-editor__main > .ck-editor__editable:not(.ck-focused) + .ck-scientific-calculator-panel {
+    display: none;
+}
+
+.ck-scientific-calculator-panel {
+    background: #fff !important;
+    border-top: 1px solid #ddd !important;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1) !important;
+    padding: 10px !important;
+}
+
+.ck-hidden {
+    display: none !important;
+}
+
+/* Tabs */
+.ck-calculator-tabs {
+    display: flex !important;
+    gap: 5px !important;
+    margin-bottom: 10px !important;
+    border-bottom: 1px solid #ddd !important;
+    flex-wrap: wrap !important;
+}
+
+.ck-calculator-tab {
+    padding: 8px 12px !important;
+    background: #f5f5f5 !important;
+    border: none !important;
+    border-radius: 4px 4px 0 0 !important;
+    cursor: pointer !important;
+    font-size: 14px !important;
+    transition: background 0.2s !important;
+}
+
+.ck-calculator-tab:hover {
+    background: #e8e8e8 !important;
+}
+
+.ck-calculator-tab.active {
+    background: #4a90e2 !important;
+    color: #fff !important;
+    font-weight: bold !important;
+}
+
+/* Keyboard Grid */
+.ck-calculator-keyboard {
+    min-height: 200px !important;
+}
+
+.ck-calculator-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr)) !important;
+    gap: 5px !important;
+}
+
+.ck-calculator-symbol {
+    padding: 10px 5px !important;
+    background: #f9f9f9 !important;
+    border: 1px solid #ddd !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    font-size: 16px !important;
+    font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', sans-serif !important;
+    transition: all 0.2s !important;
+    text-align: center !important;
+}
+
+.ck-calculator-symbol:hover {
+    background: #4a90e2 !important;
+    color: #fff !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+.ck-calculator-symbol:active {
+    transform: translateY(0) !important;
+}
+
